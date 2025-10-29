@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+            padding: 20px;
+            font-size: 50px;
+            color: #fff;
+            text-shadow: 0 10px 10px rgba(0, 0, 0, 0.5)
+        }
+
+        .vevet-svh {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            
+            width: 100%;
+            height: calc(100 * var(--svh));
+            background-color: #000;
+            background-image: url('https://picsum.photos/id/810/1280/1280?grayscale');
+            background-position: center;
+            background-size: cover;
+        }
+
+        .native-svh {
+            margin-top: 50px;
+            
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            
+            width: 100%;
+            height: 100svh;
+            background-color: #000;
+            background-image: url('https://picsum.photos/id/810/1280/1280?grayscale');
+            background-position: center;
+            background-size: cover;
+        }
+    </style>
+
+    <div class="vevet-svh">vevet.svh</div>
+
+    <div class="native-svh">native svh</div>
+
+    <script type="module">
+        import { initVevet } from "https://esm.sh/vevet@5";
+
+        initVevet();    
+    </script>
+</body>
+</html>
